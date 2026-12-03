@@ -1,0 +1,2 @@
+const ano = /* Cria uma "caixinha" com um nome para guardar algo */ document.getElementById("ano") /* Acha no HTML o elemento com id="x" */
+ano.textContent /* Troca o texto dentro de um elemento */ = new Date().getFullYear()

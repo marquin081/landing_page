@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MImports</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Link do google fontes -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> <!-- Cabeçalho (topo do site) -->
+        <h1>MImports</h1> <!-- Título principal da página -->
+        <nav> <!-- Menu de navegação -->
+            <a class='botão' href="#catalogo">Catálogo</a> <!-- Link -->
+            <a href="#como_comprar">Como comprar</a>
+            <a href="#contato">Contato</a>
+        </nav> <!-- Menu de navegação -->
+    </header>
+
+    <section class="hero" > <!-- Uma seção da página (CLASS=HERO = Seção principal) -->
+        <h2>A camisa do seu time na porta da sua casa!</h2>
+        <p>A loja de camisa top 1 do Brasil! Selecione o modelo, efetue o pagamento e aguarde a campainha tocar!</p> <!-- Parágrafo de texto -->
+        <a class="botao" href="#catalogo">Ver Catálogo</a>
+    </section>
+
+    <section id="catalogo">
+        <h2>Nossas camisas:</h2>
+
+        <div class="grade"> <!-- Divisão -->
+            
+            <article> <!-- Conteudo que faz sentido sozinho -->
+                <img src="imagens/charlie.png" alt="Camisa Edição Charlie Brown Jr.">
+                <h3>Camisa Santos Charlie Brown Jr.</h3>
+                <p>R$ 249,00</p>
+
+                <label for="tamanhocharlie">Tamanho</label> <!-- O rótulo do campo, como "Tamanho" -->
+                <select name="tamanhocharlie" id="tamanhocharlie"> <!-- A caixinha que abre uma lista de escolhas -->
+                    <option value="p">P</option>
+                    <option value="m">M</option>
+                    <option value="g">G</option>
+                    <option value="gg">GG</option>
+                </select>
+
+                <a class="botao" href="https://wa.me/5581981589551">Pedir no WhatsApp</a>
+
+            </article>
+
+            <article>
+                <img src="imagens/pele.png" alt="Camisa Pele.">
+                <h3>Camisa Santos Pele</h3>
+                <p>R$ 299,00</p>
+
+                <label for="tamanhopele">Tamanho</label>
+                <select name="tamanhopele" id="tamanhopele">
+                    <option value="p">P</option>
+                    <option value="m">M</option>
+                    <option value="g">G</option>
+                    <option value="gg">GG</option>
+                </select>
+
+                <a class='botao' href="https://wa.me/5581981589551">Pedir no WhatsApp</a>
+
+            </article>
+
+        </div>
+    </section>
+
+    <section id="como_comprar">
+        <h2>Como comprar</h2>
+        <p>Escolha o modelo, clique no botão "Pedir no WhatsApp", efetue o pagamento e espere a sua nova camisa. </p>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Chame a gente no WhatsApp</p>
+        <a class="botao" href="https://wa.me/5581981589551">Contato WhatsApp</a>
+    </section>
+
+    <footer> <!-- Rodape -->
+    <p>© <span id="ano"></span> MImports</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
